@@ -12,6 +12,11 @@
 </div>
 
 ---
+🧹 Disk Cleanup — automated Windows disk cleanup integration
+
+🤖 AI Assistant — built-in AI chat for help and analysis
+
+📦 App Uninstaller — browse and uninstall installed programs
 
 ## 📸 Preview
 
